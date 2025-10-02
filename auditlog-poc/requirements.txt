@@ -1,0 +1,10 @@
+#Flask
+#Flask-SQLAlchemy
+#psycopg2-binary
+#elasticsearch
+#requests
+#openai
+#scikit-learn     # optional later, for ML detector
+#python-dotenv    # to load env vars locally
+Flask==3.0.0
+Flask-CORS==4.0.0

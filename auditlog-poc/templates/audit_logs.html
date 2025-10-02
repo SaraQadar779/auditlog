@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Audit Logs</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/audit_logs.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Audit Logs</h1>
+
+    <!-- Filter Section -->
+    <div class="filter-bar">
+      <input type="text" id="searchQuery" placeholder="Search logs (e.g. failed_login, john)">
+      <button onclick="fetchLogs()">Search</button>
+      <button onclick="summarizeLogs()">Summarize Logs</button>
+    </div>
+
+    <!-- Results Table -->
+    <table id="logsTable">
+      <thead>
+        <tr>
+          <th>Timestamp</th>
+          <th>User</th>
+          <th>Event</th>
+          <th>App</th>
+          <th>IP</th>
+          <th>Anomaly</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Filled dynamically by JS -->
+      </tbody>
+    </table>
+
+    <!-- Summary Section -->
+    <div id="summarySection" class="summary-card hidden">
+      <h2>AI Summary</h2>
+      <p id="summaryText">No summary generated yet.</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/audit_logs.js') }}"></script>
+</body>
+</html>
